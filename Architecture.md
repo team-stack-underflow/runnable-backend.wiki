@@ -27,3 +27,5 @@ To support an unlimited number of concurrent users, the AWS Fargate launch type 
 ## Amazon Elastic Container Registry (ECR)
 
 Amazon ECR stores all of the container images used for ECS container instances. When a new container instance is launched, ECS retrieves a fresh container image from ECR to use for execution.
+
+For more information on how each container handles input and output, please see the [containers wiki page](https://github.com/team-stack-underflow/containers/wiki/IO-Pipelines).
